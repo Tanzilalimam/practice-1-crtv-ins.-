@@ -187,7 +187,7 @@ img{
     justify-content: flex-start;
     align-content: center;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 15px;
 }
 .card{
     padding: 24px;

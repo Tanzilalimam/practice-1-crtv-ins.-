@@ -1,4 +1,4 @@
-/* ### xtra large ### */
+/* ### xtra large device ### */
 @media (min-width: 1200px) and (max-width: 1399.98px){
 /* banner section starts here */
 #banner{
@@ -59,6 +59,7 @@
 .cards-section{
     justify-content: center;
     align-items: center;
+    gap: 10px;
 }
 .card{
     padding: 24px;
@@ -235,7 +236,7 @@
 /* footer section ends here */
 }
 
-/* ### large ### */
+/* ### large device ### */
 @media (min-width: 992px) and (max-width: 1199.98px){
 /* nav bar starts here */
 
@@ -330,6 +331,7 @@
 .cards-section{
     justify-content: center;
     align-items: center;
+    gap: 10px;
 }
 .card{
     padding: 24px;
@@ -539,7 +541,7 @@
 /* footer section ends here */
 }
 
-/* ### medium ### */
+/* ### medium device ### */
 @media (min-width: 768px) and (max-width: 991.98px){
 /* nav bar starts here */
 
@@ -633,9 +635,10 @@
 .cards-section{
     justify-content: center;
     align-items: center;
+    gap: 10px;
 }
 .card{
-    padding: 24px;
+    padding: 16px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -842,7 +845,7 @@
 /* footer section ends here */
 }
 
-/* ### small ### */
+/* ### small device ### */
 @media (min-width: 576px) and (max-width: 767.98px){
 /* nav bar starts here */
 .logo{
@@ -1149,7 +1152,7 @@
 /* footer section ends here */
 }
 
-/* ### xtra small ### */
+/* ### xtra small device ### */
 @media (max-width: 575.98px){
 /* nav bar starts here */
 .logo{
@@ -1244,7 +1247,7 @@
     align-items: center;
 }
 .card{
-    padding: 12px;
+    padding: 11px;
     display: flex;
     justify-content: center;
     align-items: center;
